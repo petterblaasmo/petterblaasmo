@@ -16,4 +16,4 @@ Full-stack developer at Cure, Norway.
 ###### Elsewhere
 
 [<img src="icons/site.svg" width="18" height="18" align="absmiddle">](https://blaasmo.dev) [**blaasmo.dev**](https://blaasmo.dev) &nbsp; The longer version.  
-[<img src="icons/link.svg" width="18" height="18" align="absmiddle">](https://x.com/creativepetter) [**X**](https://x.com/creativepetter) &nbsp; @creativepetter
+[<img src="icons/x.svg" width="18" height="18" align="absmiddle">](https://x.com/creativepetter) [**X**](https://x.com/creativepetter) &nbsp; @creativepetter
